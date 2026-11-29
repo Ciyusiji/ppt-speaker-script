@@ -1,0 +1,4 @@
+interface:
+  display_name: "开题答辩 PPT 与逐页讲稿"
+  short_description: "按报告制作或修改科研答辩 PPT，以及带页码和截图的 Word 讲稿"
+  default_prompt: "用 $ppt-speaker-script 按我的报告制作开题答辩 PPT 或逐页 Word 讲稿。"
